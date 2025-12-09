@@ -1,0 +1,31 @@
+# Requirements for LRP GCN project
+# Install with: pip install -r requirements.txt
+# Note: Install PyTorch and PyTorch Geometric separately for CUDA 11.1 compatibility
+
+# PyTorch (install via pip with CUDA 11.1 support)
+# pip install torch==1.9.1+cu111 torchvision==0.10.1+cu111 torchaudio==0.9.1 -f https://download.pytorch.org/whl/torch_stable.html
+torch==1.9.1
+
+# PyTorch Geometric and dependencies
+# Install in order after PyTorch:
+# pip install torch-scatter torch-sparse torch-cluster torch-spline-conv torch-geometric -f https://data.pyg.org/whl/torch-1.9.1+cu111.html
+torch-geometric==2.0.4
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+
+# Data processing and scientific computing
+numpy>=1.19.0,<1.24.0
+pandas>=1.1.0
+
+# Machine learning metrics
+scikit-learn>=0.24.0
+
+# Visualization
+matplotlib>=3.3.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Utilities
+tqdm>=4.50.0
