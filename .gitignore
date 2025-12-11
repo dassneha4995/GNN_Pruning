@@ -1,0 +1,48 @@
+# --- Data files ---
+# Large tabular files (many are generated during experiments)
+*.csv
+*.parquet
+
+# Dataset folders (processed/raw copies, local downloads)
+*/processed/
+*/raw/
+data/
+datasets/
+
+# --- Model checkpoints & tensors ---
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npz
+*.npy
+*.model
+
+# --- Results, pruning outputs, and large artifacts ---
+results/
+pruning/
+*/pruning_results/
+
+# --- Logs, caches, and temp files ---
+*.log
+*.cache
+.cache/
+logs/
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+
+# --- IDE/editor files ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Env files ---
+.env
