@@ -1,0 +1,7 @@
+torch
+torch-geometric
+torch-scatter
+scikit-learn
+pandas
+matplotlib
+numpy

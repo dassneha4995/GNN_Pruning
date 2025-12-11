@@ -1,0 +1,23 @@
+{
+  "train": {
+    "accuracy": 0.75,
+    "f1_macro": 0.6515736805782573,
+    "precision_macro": 0.5856911106911107,
+    "recall_macro": 0.75,
+    "roc_auc_ovr": 0.9820982142857143
+  },
+  "val": {
+    "accuracy": 0.78,
+    "f1_macro": 0.6208169357407805,
+    "precision_macro": 0.574619488121873,
+    "recall_macro": 0.6843891321126871,
+    "roc_auc_ovr": 0.956893567688994
+  },
+  "test": {
+    "accuracy": 0.790414878397711,
+    "f1_macro": 0.6306394701916074,
+    "precision_macro": 0.5843405876464883,
+    "recall_macro": 0.6921288629658712,
+    "roc_auc_ovr": 0.9599084735431758
+  }
+}

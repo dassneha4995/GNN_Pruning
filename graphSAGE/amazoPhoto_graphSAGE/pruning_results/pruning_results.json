@@ -1,0 +1,90 @@
+[
+  {
+    "ratio": 0.1,
+    "dropped_features": 74,
+    "metrics_test": {
+      "accuracy": 0.9465919701213819,
+      "f1_macro": 0.9305735309757575,
+      "precision_macro": 0.9417198872971542,
+      "recall_macro": 0.9233329796325589,
+      "roc_auc": 0.9944749553521111
+    }
+  },
+  {
+    "ratio": 0.2,
+    "dropped_features": 149,
+    "metrics_test": {
+      "accuracy": 0.9372549019607843,
+      "f1_macro": 0.9173576963431566,
+      "precision_macro": 0.9308168764227972,
+      "recall_macro": 0.911878432011217,
+      "roc_auc": 0.9940932177050916
+    }
+  },
+  {
+    "ratio": 0.3,
+    "dropped_features": 223,
+    "metrics_test": {
+      "accuracy": 0.9249299719887956,
+      "f1_macro": 0.9025608549545374,
+      "precision_macro": 0.9211078638197074,
+      "recall_macro": 0.8986834087396817,
+      "roc_auc": 0.9938103937949578
+    }
+  },
+  {
+    "ratio": 0.4,
+    "dropped_features": 298,
+    "metrics_test": {
+      "accuracy": 0.8870214752567693,
+      "f1_macro": 0.8410320680549497,
+      "precision_macro": 0.9079918059669245,
+      "recall_macro": 0.8370156348533301,
+      "roc_auc": 0.9922113245870097
+    }
+  },
+  {
+    "ratio": 0.5,
+    "dropped_features": 372,
+    "metrics_test": {
+      "accuracy": 0.795891690009337,
+      "f1_macro": 0.7397479802434829,
+      "precision_macro": 0.883434597439166,
+      "recall_macro": 0.7416615865271882,
+      "roc_auc": 0.9885602186233384
+    }
+  },
+  {
+    "ratio": 0.6,
+    "dropped_features": 447,
+    "metrics_test": {
+      "accuracy": 0.5852474323062559,
+      "f1_macro": 0.5194925714123708,
+      "precision_macro": 0.8648621278465963,
+      "recall_macro": 0.5265467279238367,
+      "roc_auc": 0.9756173087877766
+    }
+  },
+  {
+    "ratio": 0.7,
+    "dropped_features": 521,
+    "metrics_test": {
+      "accuracy": 0.5221288515406163,
+      "f1_macro": 0.4430371107332671,
+      "precision_macro": 0.709817589005604,
+      "recall_macro": 0.4618996556558028,
+      "roc_auc": 0.9598405090115025
+    }
+  },
+  {
+    "ratio": 0.8,
+    "dropped_features": 596,
+    "metrics_test": {
+      "accuracy": 0.6797385620915033,
+      "f1_macro": 0.5733824617224736,
+      "precision_macro": 0.8524024606972067,
+      "recall_macro": 0.5778700748176853,
+      "roc_auc": 0.973971171567793
+    }
+  }
+]
