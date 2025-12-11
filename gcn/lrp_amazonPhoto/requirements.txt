@@ -1,0 +1,15 @@
+# Minimal requirements (may need platform-specific wheels for torch-geometric)
+torch
+torchvision
+torchaudio
+scikit-learn
+pandas
+matplotlib
+numpy
+
+# PyTorch Geometric related packages - these typically need matching wheels
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+torch-geometric
